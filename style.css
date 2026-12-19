@@ -9,4 +9,16 @@
 .hero-copy,.instrument,.study-catalog{min-width:0}
 @media(max-width:760px){h1{font-size:clamp(40px,12.2vw,85px)}.hero-actions{flex-wrap:wrap}.mode-switch button{min-height:36px}.study-filters button{min-height:40px}.instrument-bottom{flex-wrap:wrap}.contact h2{min-width:0}.contact h2 em{overflow-wrap:anywhere}}
 @media(max-width:400px){.instrument-bottom>.mono{display:none}.hero-foot>span{display:none}.material-kind{display:none}.contact h2{font-size:32px}.header nav{gap:15px}}
+.orbit-project{position:relative;grid-column:1/-1;display:grid;grid-template-columns:inherit;column-gap:inherit;align-items:center}
+.orbit-art{height:auto;padding:46px 0 24px;background:radial-gradient(ellipse at center,#20352d,#151f1c)}
+.orbit-art .art-meta{color:#92a99a}
+.orbit-art img{display:block;margin:auto;width:min(87%,520px);height:auto;border-radius:6px;box-shadow:0 12px 32px #0005}
+.orbit-project .project-info{min-width:0;padding-top:0}
+.orbit-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px;margin-top:24px}
+.orbit-actions .primary{padding:14px 20px;gap:24px}
+.orbit-actions .primary:hover{transform:none}
+.orbit-actions .primary::after{content:'';position:absolute;inset:0;z-index:2}
+.orbit-actions .text-link{position:relative;z-index:3;padding-block:14px}
+@media(max-width:760px){.orbit-project .project-info{padding-top:18px}.orbit-actions{margin-top:18px}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.orbit-art img{transition:transform .5s}.orbit-project:hover .orbit-art img{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
